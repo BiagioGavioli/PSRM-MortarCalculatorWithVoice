@@ -1,0 +1,31 @@
+{
+  "mortar_name": "Squad 44 Standard Mortar (81mm / 3-inch / GrW 34)",
+  "notes": "Tabella balistica facilmente modificabile: distance_m (metri) -> mil (elevazione). Le distanze intermedie vengono calcolate tramite interpolazione lineare.",
+  "table": [
+    {"distance_m": 50, "mil": 1579},
+    {"distance_m": 100, "mil": 1558},
+    {"distance_m": 150, "mil": 1538},
+    {"distance_m": 200, "mil": 1517},
+    {"distance_m": 250, "mil": 1496},
+    {"distance_m": 300, "mil": 1475},
+    {"distance_m": 350, "mil": 1454},
+    {"distance_m": 400, "mil": 1432},
+    {"distance_m": 450, "mil": 1410},
+    {"distance_m": 500, "mil": 1388},
+    {"distance_m": 550, "mil": 1365},
+    {"distance_m": 600, "mil": 1342},
+    {"distance_m": 650, "mil": 1318},
+    {"distance_m": 700, "mil": 1293},
+    {"distance_m": 750, "mil": 1268},
+    {"distance_m": 800, "mil": 1241},
+    {"distance_m": 850, "mil": 1213},
+    {"distance_m": 900, "mil": 1184},
+    {"distance_m": 950, "mil": 1153},
+    {"distance_m": 1000, "mil": 1119},
+    {"distance_m": 1050, "mil": 1082},
+    {"distance_m": 1100, "mil": 1040},
+    {"distance_m": 1150, "mil": 990},
+    {"distance_m": 1200, "mil": 921},
+    {"distance_m": 1250, "mil": 800}
+  ]
+}

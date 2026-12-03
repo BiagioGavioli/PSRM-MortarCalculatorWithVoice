@@ -1,0 +1,27 @@
+{
+  "defaults": {
+    "width_meters": 4200,
+    "height_meters": 4200,
+    "grid_size_meters": 300,
+    "grid_offset_x_px": 0,
+    "grid_offset_y_px": 0,
+    "grid_offset_x_meters": 0,
+    "grid_offset_y_meters": 0,
+    "start_col": "A",
+    "start_row": 1
+  },
+  "maps": {
+    "sample_training_range.png": {
+      "display_name": "Training Range (Sample 4200m x 4200m)",
+      "width_meters": 4200,
+      "height_meters": 4200,
+      "grid_size_meters": 300,
+      "grid_offset_x_px": 0,
+      "grid_offset_y_px": 0,
+      "grid_offset_x_meters": 0,
+      "grid_offset_y_meters": 0,
+      "start_col": "A",
+      "start_row": 1
+    }
+  }
+}
